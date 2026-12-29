@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Taurus Browser</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<header>
+<a class="logo" href="./"><img src="mark.svg" width="34" alt="">Taurus Browser</a>
+<button id="theme" aria-label="Switch theme" title="Switch theme">☾</button>
+<button id="auth">Sign in</button>
+</header>
+<main>
+<h1>Taurus</h1>
+<form>
+<svg viewBox="0 0 24 24" width="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" aria-label="Search the web" placeholder="Search the web" maxlength="256" required autocomplete="off">
+<button aria-label="Search" id="go">→</button>
+</form>
+<nav aria-label="Search engine"></nav>
+<div id="info" role="status"></div>
+<section></section>
+</main>
+<footer><span id="time"></span><button id="help">How search works</button></footer>
+<dialog><h2>Taurus Browser</h2><p id="note"></p><button id="close">Got it</button></dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</html>

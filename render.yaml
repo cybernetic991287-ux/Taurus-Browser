@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: taurus-browser-api
+    runtime: rust
+    plan: free
+    buildCommand: cargo build --release --locked
+    startCommand: ./target/release/taurus
+    healthCheckPath: /health
+    envVars:
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: FIREBASE_API_KEY
+        sync: false
+      - key: SERPAPI_KEY
+        sync: false
